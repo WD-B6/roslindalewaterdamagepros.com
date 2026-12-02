@@ -1,0 +1,20 @@
+{
+ "name": "Roslindale Water Damage Pros",
+ "short_name": "Roslindale WD Pros",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "rgb(28,34,40)",
+ "theme_color": "rgb(28,34,40)",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
